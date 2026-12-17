@@ -1,0 +1,6 @@
+{
+  "name": "NERVO",
+  "description": "شركة NERVO للتسويق الإلكتروني، الإعلانات الممولة على فيسبوك وإنستجرام، التصوير التجاري الاحترافي للمحلات والشركات والمطاعم والمصانع، والإعلانات الصحفية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
